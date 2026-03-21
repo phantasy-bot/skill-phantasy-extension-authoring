@@ -2,5 +2,6 @@
   "slug": "skill-phantasy-extension-authoring",
   "kind": "skill",
   "repoUrl": "https://github.com/phantasy-bot/skill-phantasy-extension-authoring",
-  "phase": "source-extracted"
+  "phase": "source-extracted",
+  "packageName": "@phantasy/skill-phantasy-extension-authoring"
 }

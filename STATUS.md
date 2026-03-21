@@ -14,6 +14,6 @@ This repo now receives a true source payload from the Phantasy monorepo. Keep re
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/skill-phantasy-extension-authoring.git skills/phantasy-extension-authoring
+phantasy extensions install skill phantasy-extension-authoring
 ```
 
