@@ -1,0 +1,34 @@
+{
+  "name": "@phantasy/skill-phantasy-extension-authoring",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Phantasy extension authoring guide for choosing and scaffolding plugins, skills, themes, and workflows with the correct workspace taxonomy.",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "STATUS.md",
+    "SYNC_MANIFEST.json",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "keywords": [
+    "phantasy",
+    "skill",
+    "phantasy-extension-authoring"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phantasy-bot/skill-phantasy-extension-authoring"
+  },
+  "homepage": "https://github.com/phantasy-bot/skill-phantasy-extension-authoring",
+  "publishConfig": {
+    "access": "public"
+  },
+  "phantasy": {
+    "kind": "skill",
+    "workspace": "operations",
+    "extensionKind": "behavior",
+    "skillEntry": "SKILL.md"
+  }
+}

@@ -2,6 +2,7 @@
 
 Phantasy extension authoring guide for choosing and scaffolding plugins, skills, themes, and workflows with the correct workspace taxonomy.
 
+Package: `@phantasy/skill-phantasy-extension-authoring`
 Type: `skill`
 Workspace: `operations`
 Extension kind: `behavior`
@@ -11,7 +12,7 @@ Phase: `source-extracted`
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/skill-phantasy-extension-authoring.git skills/phantasy-extension-authoring
+phantasy extensions install skill phantasy-extension-authoring
 ```
 
 ## Status
